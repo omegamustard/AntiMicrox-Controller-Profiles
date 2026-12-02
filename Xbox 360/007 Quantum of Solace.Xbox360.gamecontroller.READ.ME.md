@@ -19,7 +19,7 @@ Important Notes - Set Cycle Weapon to 5 in Options/Controls/Weapon to be able to
 |Look Left|Right Stick - Left|Mouse Left|
 |Look Down|Right Stick - Down|Mouse Down|
 |Look Right|Right Stick - Right|Mouse Right|
-|Swap Main Weapon / Side Arm|D-Pad - Up|Arrow Key Up / 1, Cycle, 2|
+|Swap Main Weapon / Side Arm|D-Pad - Up|Arrow Key Up / 1, Cycle, 2 / Arrow Key Up|
 |Switch Fire Rate|D-Pad - Left|Arrow Key Left / X|
 |Toggle Silencer|D-Pad - Down|Arrow Key Down / 4|
 |Switch Grenade Type|D-Pad - Right|Arrow Key Right / 3|
