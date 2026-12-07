@@ -10,6 +10,8 @@ Important Notes - The PC version controls are very different from the PS2 versio
 * On the PS2, the Triangle Button will exit a menu. I have replaced this with the Holster Weapon Key.
 * On PC, there is a dedicated Inventory Key. This is mapped to the D-Pad Up by holding it for .50 second.
 * On PC, there is a key for Toggling Run/Walk. This is mapped to the A button by holding it for .50 second.
+
+  * Keep Holding it down to keep Running or Walking depending on if you have Always Run turned on.
 * On the Menu, you can use the Right Control Stick to Navigate and then hold A to click into items.
 
   * You can also move Up and Down with the Left Control Stick on Menus.
