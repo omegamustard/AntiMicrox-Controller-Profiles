@@ -6,7 +6,7 @@ Important Notes - Set Cycle Weapon to 5 in Options/Controls/Weapon to be able to
 
 * If you need to switch between main weapon and sidearm. You can do this with D-Pad Up
 * For Takedowns/Melee, Activate with Right Stick Click. You will then need to use the Right Stick to move the reticule into the smaller circle reticule and click the Right Trigger.
-* On the Menu, you can use the Right Control Stick to Navigate and then use the Right Trigger to click into items.
+* On the Menu, you can use the Right Control Stick or D-Pad to Navigate and then use the Right Trigger or Enter to click into items.
 
   * Pressing Start will exit from Menus.
 
@@ -32,7 +32,7 @@ Important Notes - Set Cycle Weapon to 5 in Options/Controls/Weapon to be able to
 |Melee / Takedown|Right Stick - Click|Q|
 |Jump|Y|Space|
 |Reload|X|R|
-|Take Cover|A|E|
+|Take Cover|A|E / Enter|
 |Crouch / Change Stance|B|C|
 |Cycle Weapons|Left Bumper/Shoulder|5|
 |Grenade|Right Bumper/Shoulder|G|
