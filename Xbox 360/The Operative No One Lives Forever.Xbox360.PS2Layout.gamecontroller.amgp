@@ -211,7 +211,7 @@
                         <mode>keyboard</mode>
                     </slot>
                     <slot>
-                        <code>500</code>
+                        <code>300</code>
                         <mode>hold</mode>
                     </slot>
                     <slot>
