@@ -8,8 +8,8 @@ Important Notes - The PC version controls are very different from the PS2 versio
 
   * I have set D-Pad Down for the Flashlight / Torch Key.
 * On the PS2, the Triangle Button will exit a menu. I have replaced this with the Holster Weapon Key.
-* On PC, there is a dedicated Inventory Key. This is mapped to the D-Pad Up by holding it for .50 second.
-* On PC, there is a key for Toggling Run/Walk. This is mapped to the A button by holding it for .50 second.
+* On PC, there is a dedicated Inventory Key. This is mapped to the D-Pad Up by holding it for .30 seconds.
+* On PC, there is a key for Toggling Run/Walk. This is mapped to the A button by holding it for .30 seconds.
 
   * Keep Holding it down to keep Running or Walking depending on if you have Always Run turned on.
 * On PC, Zooming In and Out are two separate keys. You will press X to Zoom in and hold X to Zoom out.
