@@ -17,6 +17,7 @@ Important Notes - The PC version controls are very different from the PS2 versio
 
   * You can also move Up and Down with the Left Control Stick on Menus.
   * Pressing Back will exit from Menus.
+* I have updated the Stick 2 settings, Dead Zone, Max Zone, etc. I have included a screenshot of this.
 
 
 
