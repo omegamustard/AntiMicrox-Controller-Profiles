@@ -9,6 +9,8 @@ Important Notes - Set Cycle Weapon to 5 in Options/Controls/Weapon to be able to
 * On the Menu, you can use the Right Control Stick or D-Pad to Navigate and then use the Right Trigger or A to click into items.
 
   * Pressing Start will exit from Menus.
+* You can skip cutscenes by pressing the Right Trigger after a few seconds of the cutscene playing.
+* I have updated the Stick 2 settings, Dead Zone, Max Zone, etc. I have included a screenshot of this.
 
 
 
@@ -38,7 +40,7 @@ Important Notes - Set Cycle Weapon to 5 in Options/Controls/Weapon to be able to
 |Grenade|Right Bumper/Shoulder|G|
 |Open Phone Menu / Objectives|Back|Tab|
 |Pause|Start|Esc|
-|Pick Up Weapon / Activate|Hold X for 1 second|F|
+|Pick Up Weapon / Activate|Hold X for .5 second|F|
 |Keypad Hacking|D-Pad Buttons|Arrows Keys|
 
 
