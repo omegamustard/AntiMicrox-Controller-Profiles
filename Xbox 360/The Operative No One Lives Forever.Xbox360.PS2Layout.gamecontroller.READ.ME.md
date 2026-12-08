@@ -47,9 +47,9 @@ Important Notes - The PC version controls are very different from the PS2 versio
 |Fire Weapon / Punch|Right Bumper/Shoulder|F|
 |Menu|Back|Esc|
 |Pause / Objectives|Start|Left Tab|
-|Inventory|Hold D-Pad Up for .50 seconds|I|
-|Walk|Hold A for .50 seconds, Keep Holding|Enter|
-|Zoom Out|Hold X for .50 seconds|M|
+|Inventory|Hold D-Pad Up for .30 seconds|I|
+|Walk|Hold A for .30 seconds, Keep Holding|Enter|
+|Zoom Out|Hold X for .30 seconds|M|
 
 
 
