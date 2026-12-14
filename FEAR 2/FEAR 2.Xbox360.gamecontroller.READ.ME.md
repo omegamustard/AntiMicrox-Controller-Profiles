@@ -7,6 +7,7 @@ Important Notes - This is a copy of the Xbox 360 Layout.
 * Two changes have been made. On the Xbox 360, D-Pad Right would select your next weapon. I have made that the Left Bumper for pressing it. You will hold the button to open the Weapon Wheel.
 * The other change is the D-Pad Right now cycles your Fire Mode and holding it will activate Thermal Vision.
 * I have updated the Stick 2 settings, Dead Zone, Max Zone, etc. I have included a screenshot of this.
+* You can navigate menus with the D-Pad and enter menus with A. Pressing Start with exit menus.
 
 
 
