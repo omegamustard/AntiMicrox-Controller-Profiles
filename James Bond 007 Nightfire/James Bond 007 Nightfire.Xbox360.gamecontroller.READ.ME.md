@@ -2,9 +2,9 @@ James Bond 007 Nightfire.Xbox360.gamecontroller
 
 
 
-Important Notes - Set Cycle Weapon to 5 in Options/Controls/Weapon to be able to Cycle Weapons with Left Bumper.
+Important Notes - This is still a work in progress.
 
-* If you need to switch between main weapon and sidearm. You can do this with D-Pad Up
+* You can navigate menus with the D-Pad and select items with Enter. Pressing Start will exit menus.
 
 
 
